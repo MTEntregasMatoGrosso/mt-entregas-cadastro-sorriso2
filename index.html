@@ -69,7 +69,7 @@
   <div class="progress-text" id="progress-text">Seção 1 de 7</div>
 
   <div class="header-img">
-    <img src="./banner.png" alt="Cadastro de Entregadores MT Entregas - Operação Keeta" style="width:100%;display:block;border-radius:8px 8px 0 0;">
+    <img src="./banner-sorriso.png" alt="Cadastro de Entregadores MT Entregas - Operação Keeta" style="width:100%;display:block;border-radius:8px 8px 0 0;">
   </div>
 
   <!-- Seção 1: Boas-vindas -->
@@ -324,7 +324,10 @@
       <label>Horário do treinamento <span class="req">*</span></label>
       <div class="help-text">O treinamento tem duração aproximada de 1 hora.</div>
       <div class="time-options">
-        <label><input type="radio" name="q16_horario" value="noite_18h" checked><span>Noite — 18:00h</span></label>
+        <label><input type="radio" name="q16_horario" value="manha_10h"><span>Manhã — 10:00h</span>
+        </label>
+        <label>
+          <input type="radio" name="q16_horario" value="tarde_16h" checked><span>Tarde — 16:00h</span></label>
       </div>
       <div class="error-msg" id="e_q16_horario">⚠️ Selecione um horário</div>
     </div>
@@ -419,7 +422,7 @@
       <div style="padding:16px; background:#fff; border:1px solid #e0e0e0; border-radius:12px; box-shadow:0 1px 4px rgba(0,0,0,0.04); text-align:center;">
         <div style="font-size:20px; margin-bottom:6px;">📍</div>
         <strong style="font-size:14px; color:#003366; display:block; margin-bottom:4px;">Endereço do treinamento</strong>
-        <p style="font-size:12px; color:#666; line-height:1.5;"><strong>MT Entregas</strong><br>Rua das Primaveras, nº 2792<br>Sorriso - MT, 78550-000</p>
+        <p style="font-size:12px; color:#666; line-height:1.5;"><strong>MT Entregas</strong><br>R.5, 1202 - Jardim das Américas<br>(em frente ao Senai)<br>Sorriso - MT</p>
       </div>
     </div>
 
@@ -826,7 +829,7 @@ function maskPhone(el) {
 function openWhatsApp() {
   const nome = entregadorNome || 'Nome não informado';
   const msg = 'Olá! Tudo bem?%0A%0AAcabei de concluir meu pré-cadastro.%0A%0AMeu nome é ' + nome + ' e tenho interesse em realizar entregas pela MT Entregas, parceira da Keeta.%0A%0AGostaria de dar continuidade ao processo e receber as próximas orientações.%0A%0AObrigado!';
-  window.open('https://wa.me/556692068700?text=' + msg, '_blank');
+  window.open('https://wa.me/066992484041?text=' + msg, '_blank');
 }
 
 var entregadorNome = '';
